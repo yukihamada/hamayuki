@@ -1,0 +1,16 @@
+{
+ "final2": {
+  "dur": 242.2,
+  "tempo": 123.0,
+  "lufs": -14.0,
+  "tp": -1.0,
+  "lra": 3.4,
+  "low": 0.631,
+  "cent": 1590,
+  "flux": 2.702,
+  "contrast_db": 4.1,
+  "flat_min": 0.5,
+  "intro_low": 1.17,
+  "outro_low": 1.24
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "r3-a": {
+  "pacific": {
+   "share": 0.15,
+   "max": 0.25,
+   "hits": [
+    "2:00(Ukulele 0.25)",
+    "2:30(Ukulele 0.21)",
+    "3:10(Plucked string instrument 0.17)"
+   ]
+  },
+  "percussion": {
+   "share": 0.45,
+   "max": 0.4,
+   "hits": [
+    "0:00(Conga 0.14)",
+    "0:10(Conga 0.25)",
+    "0:50(Conga 0.33)",
+    "1:00(Drum 0.23)",
+    "1:20(Conga 0.13)",
+    "1:40(Conga 0.29)",
+    "2:10(Drum 0.40)",
+    "2:20(Drum 0.28)",
+    "2:40(Conga 0.23)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.07,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.0,
+   "max": 0.03,
+   "hits": []
+  },
+  "top10": [
+   [
+    "Music",
+    0.815
+   ],
+   [
+    "Wood block",
+    0.175
+   ],
+   [
+    "Afrobeat",
+    0.139
+   ],
+   [
+    "Musical instrument",
+    0.136
+   ],
+   [
+    "Percussion",
+    0.126
+   ],
+   [
+    "Drum",
+    0.107
+   ],
+   [
+    "Music of Africa",
+    0.099
+   ],
+   [
+    "Salsa music",
+    0.098
+   ],
+   [
+    "Drum kit",
+    0.049
+   ],
+   [
+    "Snare drum",
+    0.049
+   ]
+  ]
+ },
+ "r3-b": {
+  "pacific": {
+   "share": 0.37,
+   "max": 0.79,
+   "hits": [
+    "0:00(Ukulele 0.79)",
+    "0:10(Ukulele 0.65)",
+    "0:30(Guitar 0.15)",
+    "1:00(Ukulele 0.50)",
+    "1:30(Ukulele 0.40)",
+    "1:40(Ukulele 0.28)",
+    "2:20(Ukulele 0.24)"
+   ]
+  },
+  "percussion": {
+   "share": 0.05,
+   "max": 0.23,
+   "hits": [
+    "1:40(Drum 0.23)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.11,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.0,
+   "max": 0.09,
+   "hits": []
+  },
+  "top10": [
+   [
+    "Music",
+    0.885
+   ],
+   [
+    "Ukulele",
+    0.163
+   ],
+   [
+    "Musical instrument",
+    0.14
+   ],
+   [
+    "Salsa music",
+    0.102
+   ],
+   [
+    "Electronic music",
+    0.098
+   ],
+   [
+    "House music",
+    0.067
+   ],
+   [
+    "Afrobeat",
+    0.061
+   ],
+   [
+    "Dance music",
+    0.059
+   ],
+   [
+    "Inside, small room",
+    0.055
+   ],
+   [
+    "Guitar",
+    0.053
+   ]
+  ]
+ }
+}

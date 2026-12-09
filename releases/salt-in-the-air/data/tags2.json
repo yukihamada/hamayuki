@@ -1,0 +1,215 @@
+{
+ "r2-a": {
+  "pacific": {
+   "share": 0.0,
+   "max": 0.01,
+   "hits": []
+  },
+  "percussion": {
+   "share": 0.28,
+   "max": 0.44,
+   "hits": [
+    "0:00(Conga 0.32)",
+    "0:20(Conga 0.15)",
+    "1:30(Drum 0.44)",
+    "2:30(Conga 0.17)",
+    "2:50(Drum 0.30)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.06,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.0,
+   "max": 0.04,
+   "hits": []
+  },
+  "top10": [
+   [
+    "Music",
+    0.822
+   ],
+   [
+    "Afrobeat",
+    0.172
+   ],
+   [
+    "Wood block",
+    0.118
+   ],
+   [
+    "Music of Africa",
+    0.104
+   ],
+   [
+    "Electronic music",
+    0.098
+   ],
+   [
+    "House music",
+    0.087
+   ],
+   [
+    "Percussion",
+    0.08
+   ],
+   [
+    "Musical instrument",
+    0.08
+   ],
+   [
+    "Drum",
+    0.076
+   ],
+   [
+    "Dance music",
+    0.076
+   ]
+  ]
+ },
+ "r2-b": {
+  "pacific": {
+   "share": 0.0,
+   "max": 0.12,
+   "hits": []
+  },
+  "percussion": {
+   "share": 0.28,
+   "max": 0.33,
+   "hits": [
+    "0:00(Conga 0.25)",
+    "1:10(Conga 0.33)",
+    "1:30(Drum 0.17)",
+    "2:20(Conga 0.32)",
+    "2:30(Conga 0.29)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.06,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.0,
+   "max": 0.06,
+   "hits": []
+  },
+  "top10": [
+   [
+    "Music",
+    0.811
+   ],
+   [
+    "Afrobeat",
+    0.122
+   ],
+   [
+    "Electronic music",
+    0.1
+   ],
+   [
+    "Percussion",
+    0.096
+   ],
+   [
+    "Musical instrument",
+    0.089
+   ],
+   [
+    "Wood block",
+    0.087
+   ],
+   [
+    "Drum",
+    0.084
+   ],
+   [
+    "Music of Africa",
+    0.081
+   ],
+   [
+    "Salsa music",
+    0.072
+   ],
+   [
+    "House music",
+    0.07
+   ]
+  ]
+ },
+ "r2-c": {
+  "pacific": {
+   "share": 0.35,
+   "max": 0.73,
+   "hits": [
+    "0:00(Ukulele 0.73)",
+    "0:10(Ukulele 0.38)",
+    "0:20(Ukulele 0.35)",
+    "1:20(Ukulele 0.54)",
+    "1:30(Ukulele 0.13)",
+    "2:40(Plucked string instrument 0.16)"
+   ]
+  },
+  "percussion": {
+   "share": 0.06,
+   "max": 0.23,
+   "hits": [
+    "2:20(Conga 0.23)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.06,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.0,
+   "max": 0.06,
+   "hits": []
+  },
+  "top10": [
+   [
+    "Music",
+    0.871
+   ],
+   [
+    "Ukulele",
+    0.152
+   ],
+   [
+    "Musical instrument",
+    0.152
+   ],
+   [
+    "Electronic music",
+    0.073
+   ],
+   [
+    "Plucked string instrument",
+    0.07
+   ],
+   [
+    "Afrobeat",
+    0.067
+   ],
+   [
+    "Guitar",
+    0.067
+   ],
+   [
+    "House music",
+    0.065
+   ],
+   [
+    "Electronica",
+    0.059
+   ],
+   [
+    "Dance music",
+    0.057
+   ]
+  ]
+ }
+}

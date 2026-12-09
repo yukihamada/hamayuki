@@ -1,0 +1,283 @@
+{
+ "apex-a": {
+  "pacific": {
+   "share": 0.0,
+   "max": 0.01,
+   "hits": []
+  },
+  "percussion": {
+   "share": 0.17,
+   "max": 0.25,
+   "hits": [
+    "0:00(Conga 0.25)",
+    "1:10(Conga 0.20)",
+    "2:00(Conga 0.23)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.03,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.0,
+   "max": 0.03,
+   "hits": []
+  },
+  "top10": [
+   [
+    "Music",
+    0.826
+   ],
+   [
+    "Afrobeat",
+    0.14
+   ],
+   [
+    "House music",
+    0.112
+   ],
+   [
+    "Wood block",
+    0.11
+   ],
+   [
+    "Electronic music",
+    0.107
+   ],
+   [
+    "Dance music",
+    0.106
+   ],
+   [
+    "Music of Africa",
+    0.082
+   ],
+   [
+    "Electronica",
+    0.07
+   ],
+   [
+    "Electronic dance music",
+    0.062
+   ],
+   [
+    "Percussion",
+    0.052
+   ]
+  ]
+ },
+ "apex-b": {
+  "pacific": {
+   "share": 0.14,
+   "max": 0.49,
+   "hits": [
+    "1:40(Guitar 0.49)",
+    "1:50(Guitar 0.21)",
+    "3:00(Guitar 0.21)"
+   ]
+  },
+  "percussion": {
+   "share": 0.0,
+   "max": 0.01,
+   "hits": []
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.04,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.33,
+   "max": 0.38,
+   "hits": [
+    "0:00(Synthesizer 0.38)",
+    "0:10(Synthesizer 0.12)",
+    "1:30(Synthesizer 0.14)",
+    "1:50(Synthesizer 0.17)",
+    "3:00(Synthesizer 0.25)",
+    "3:10(Synthesizer 0.23)",
+    "3:20(Synthesizer 0.21)"
+   ]
+  },
+  "top10": [
+   [
+    "Music",
+    0.891
+   ],
+   [
+    "Electronic music",
+    0.255
+   ],
+   [
+    "Electronica",
+    0.203
+   ],
+   [
+    "Trance music",
+    0.168
+   ],
+   [
+    "Techno",
+    0.161
+   ],
+   [
+    "Musical instrument",
+    0.113
+   ],
+   [
+    "House music",
+    0.094
+   ],
+   [
+    "Synthesizer",
+    0.092
+   ],
+   [
+    "Sampler",
+    0.064
+   ],
+   [
+    "Drum machine",
+    0.061
+   ]
+  ]
+ },
+ "apex-c": {
+  "pacific": {
+   "share": 0.0,
+   "max": 0.07,
+   "hits": []
+  },
+  "percussion": {
+   "share": 0.11,
+   "max": 0.27,
+   "hits": [
+    "2:00(Drum 0.27)",
+    "2:40(Conga 0.13)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.05,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.06,
+   "max": 0.21,
+   "hits": [
+    "1:00(Keyboard (musical) 0.21)"
+   ]
+  },
+  "top10": [
+   [
+    "Music",
+    0.834
+   ],
+   [
+    "Electronic music",
+    0.138
+   ],
+   [
+    "House music",
+    0.124
+   ],
+   [
+    "Electronica",
+    0.101
+   ],
+   [
+    "Dance music",
+    0.097
+   ],
+   [
+    "Disco",
+    0.086
+   ],
+   [
+    "Musical instrument",
+    0.078
+   ],
+   [
+    "Electronic dance music",
+    0.054
+   ],
+   [
+    "Afrobeat",
+    0.052
+   ],
+   [
+    "Techno",
+    0.049
+   ]
+  ]
+ },
+ "apex-d": {
+  "pacific": {
+   "share": 0.0,
+   "max": 0.06,
+   "hits": []
+  },
+  "percussion": {
+   "share": 0.05,
+   "max": 0.29,
+   "hits": [
+    "2:00(Drum 0.29)"
+   ]
+  },
+  "voice": {
+   "share": 0.0,
+   "max": 0.04,
+   "hits": []
+  },
+  "keys_pads": {
+   "share": 0.05,
+   "max": 0.16,
+   "hits": [
+    "3:00(Synthesizer 0.16)"
+   ]
+  },
+  "top10": [
+   [
+    "Music",
+    0.835
+   ],
+   [
+    "Electronic music",
+    0.145
+   ],
+   [
+    "Electronica",
+    0.107
+   ],
+   [
+    "Musical instrument",
+    0.1
+   ],
+   [
+    "House music",
+    0.082
+   ],
+   [
+    "Techno",
+    0.071
+   ],
+   [
+    "Dance music",
+    0.069
+   ],
+   [
+    "Electronic dance music",
+    0.068
+   ],
+   [
+    "Trance music",
+    0.058
+   ],
+   [
+    "Soundtrack music",
+    0.043
+   ]
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "tool": "MUREKA via teai.io media API (POST /api/v1/media/music, type=music, duration=60, 40 credits each)",
+ "takes": [
+  {
+   "round": 1,
+   "take": "apex-a",
+   "prompt": "Afro house, 122 BPM. Hypnotic organic percussion: congas, djembe, shakers, a rolling log drum, disco-influenced bassline with octave jumps, deep warm sub. A short chanted vocal hook, wordless \"ah-ey-oh\" call and response, repeated like a crowd chant. Pacific island colour: slack-key guitar plucks and a soft ukulele riff as the main motif. DJ friendly: 32-bar percussive intro, groove locks, hook enters, emotional breakdown with only pads, chant and slack-key, a long tension build with rising toms, then a massive warm drop where the bass and full percussion return with a new counter-melody. Switch-ups every 8 bars, never a flat loop. 32-bar percussive outro. Sunset on the beach, euphoric but deep.",
+   "lyrics": null,
+   "used": null
+  },
+  {
+   "round": 1,
+   "take": "apex-b",
+   "prompt": "Melodic house and techno, 123 BPM, Keinemusik style hypnotic groove. Dry punchy kick, rubbery mid bassline, swung percussion, a haunting breathy vocal chop hook, warm analog arpeggio that slowly opens its filter. Pacific ocean atmosphere: distant waves, a steel guitar slide motif. Long DJ intro and outro of 32 bars. Breakdown with a big emotional chord change and the vocal hook alone, then a hard-hitting drop. Hypnotic, sexy, late sunset, constant small evolutions every 8 bars. No cheesy EDM risers.",
+   "lyrics": null,
+   "used": null
+  },
+  {
+   "round": 1,
+   "take": "apex-c",
+   "prompt": "Groovy house, 124 BPM, ANOTR-style infectious groove. Bouncy swung drums, funky disco bassline, chopped soulful wordless vocal hook that everyone can sing, bright Rhodes stabs, cowbell and conga. Island twist: marimba and ukulele call-and-response melody. 16-bar drum intro and outro for DJs. Short breakdown with a cappella vocal chop, filter build, then the groove slams back with extra percussion and a new bass variation. Feel-good, summery, dancefloor energy, very catchy.",
+   "lyrics": null,
+   "used": null
+  },
+  {
+   "round": 1,
+   "take": "apex-d",
+   "prompt": "Afro melodic house, 121 BPM. Deep, emotional, cinematic. Rolling tribal percussion and log drums, warm sub bass, lush strings and a soaring wordless female vocal melody as the hook, a Polynesian pahu drum and nose-flute-like airy lead. Strong arc: 32-bar percussion intro, hook enters, big breakdown with strings and vocal, slow build, euphoric drop with a new counter-melody, 32-bar outro. Changes every 8 bars. Spiritual, sunset over the Pacific, goosebumps.",
+   "lyrics": null,
+   "used": null
+  },
+  {
+   "round": 2,
+   "take": "r2-a",
+   "prompt": "Melodic afro house, 123 BPM, Keinemusik style hypnotic groove, with a clear lead VOCAL hook. A breathy, soulful female singer sings the hook clearly and it repeats all through the track: \"Salt in the air, we come alive / Pacific light, don't say goodbye\". Organic percussion up front: congas, bongos, shakers, rimshots, rolling toms. Rubbery mid bassline, dry punchy kick, deep sub. Signature motif: Hawaiian steel guitar slides and slack-key guitar plucks answering the vocal. Distant ocean waves. 32-bar percussion-only DJ intro, vocal hook enters, breakdown with the vocal and steel guitar alone and a big chord change, long build, hard-hitting drop with a new counter-melody, small changes every 8 bars, 32-bar percussion DJ outro. Sunset, euphoric, hypnotic.",
+   "lyrics": "[Hook]\nSalt in the air, we come alive\nPacific light, don't say goodbye\n[Hook]\nSalt in the air, we come alive\nHold the night, hold the tide",
+   "used": null
+  },
+  {
+   "round": 2,
+   "take": "r2-b",
+   "prompt": "Afro house, 122 BPM, chant-driven like a current Beatport number one. Hypnotic organic percussion (djembe, congas, shakers, log drum), disco-leaning bassline with octave jumps. A strong male lead vocal and crowd call-and-response chant, sung clearly in English: lead \"Salt in the air\", crowd \"we come alive\"; lead \"Pacific light\", crowd \"don't say goodbye\". Slack-key guitar riff and ukulele strums as the melodic motif. 32-bar percussive intro and outro for DJs, breakdown with only chant and slack-key guitar, tension build with toms, massive warm drop. Evolves every 8 bars. Sunset on the beach.",
+   "lyrics": "[Hook]\nSalt in the air, we come alive\nPacific light, don't say goodbye\n[Hook]\nSalt in the air, we come alive\nHold the night, hold the tide",
+   "used": null
+  },
+  {
+   "round": 2,
+   "take": "r2-c",
+   "prompt": "Melodic house, 123 BPM, deep and hypnotic, sunset over the Pacific. Clear female vocal hook sung softly and repeated: \"Salt in the air, we come alive / Pacific light, don't say goodbye\". Ukulele riff and slide steel guitar as the lead motif, congas and shakers, warm analog arpeggio slowly opening, rubbery bass, deep kick. Long DJ intro and outro with drums only. Emotional breakdown with vocal and ukulele, then a powerful drop. No cheesy EDM risers. Changes every 8 bars.",
+   "lyrics": "[Hook]\nSalt in the air, we come alive\nPacific light, don't say goodbye\n[Hook]\nSalt in the air, we come alive\nHold the night, hold the tide",
+   "used": "ukulele breaks, drops and the clean first vocal hook (used twice)"
+  },
+  {
+   "round": 3,
+   "take": "r3-a",
+   "prompt": "Melodic afro house, 123 BPM, Keinemusik style hypnotic groove, with a clear lead VOCAL hook. A breathy, soulful female singer sings the hook clearly and it repeats all through the track: \"Salt in the air, we come alive / Pacific light, don't say goodbye\". Lead motif: a bright ukulele riff, clearly audible, answered by Hawaiian slide steel guitar. Organic percussion up front: congas, bongos, shakers, rimshots, rolling toms. Rubbery mid bassline, dry punchy kick and a deep, heavy sub bass. The kick and congas play from the very first beat: 32-bar drums-and-percussion DJ intro, then the ukulele riff, then the vocal hook. Breakdown with only the vocal and ukulele and a big chord change, long build with toms, hard-hitting drop with a new counter-melody, small changes every 8 bars, 32-bar drums DJ outro. Sunset over the Pacific, euphoric, hypnotic.",
+   "lyrics": "[Hook]\nSalt in the air, we come alive\nPacific light, don't say goodbye\n[Hook]\nSalt in the air, we come alive\nHold the night, hold the tide",
+   "used": "instrumental: bars without any vocal, intro/outro drums & bass stems"
+  },
+  {
+   "round": 3,
+   "take": "r3-b",
+   "prompt": "Melodic afro house, 123 BPM, Keinemusik style hypnotic groove, with a clear lead VOCAL hook. A breathy, soulful female singer sings the hook clearly and it repeats all through the track: \"Salt in the air, we come alive / Pacific light, don't say goodbye\". Lead motif: a bright ukulele riff, clearly audible, answered by Hawaiian slide steel guitar. Organic percussion up front: congas, bongos, shakers, rimshots, rolling toms. Rubbery mid bassline, dry punchy kick and a deep, heavy sub bass. The kick and congas play from the very first beat: 32-bar drums-and-percussion DJ intro, then the ukulele riff, then the vocal hook. Breakdown with only the vocal and ukulele and a big chord change, long build with toms, hard-hitting drop with a new counter-melody, small changes every 8 bars, 32-bar drums DJ outro. Sunset over the Pacific, euphoric, hypnotic.",
+   "lyrics": "[Hook]\nSalt in the air, we come alive\nPacific light, don't say goodbye\n[Hook]\nSalt in the air, we come alive\nHold the night, hold the tide",
+   "used": null
+  }
+ ]
+}

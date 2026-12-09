@@ -1,0 +1,30 @@
+{
+ "apex-a": {
+  "dur": 176.3,
+  "tempo": 123.0,
+  "lufs": -12.0,
+  "tp": 0.6,
+  "lra": 4.4,
+  "low": 0.669,
+  "cent": 1500,
+  "flux": 3.089,
+  "contrast_db": 3.8,
+  "flat_min": 0.8,
+  "intro_low": 0.84,
+  "outro_low": 1.15
+ },
+ "apex-b": {
+  "dur": 210.0,
+  "tempo": 123.0,
+  "lufs": -11.5,
+  "tp": 0.3,
+  "lra": 6.9,
+  "low": 0.647,
+  "cent": 1086,
+  "flux": 2.371,
+  "contrast_db": 6.7,
+  "flat_min": 0,
+  "intro_low": 0.91,
+  "outro_low": 0.69
+ }
+}

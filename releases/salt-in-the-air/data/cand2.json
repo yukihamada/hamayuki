@@ -1,0 +1,44 @@
+{
+ "r2-a": {
+  "dur": 178.1,
+  "tempo": 123.0,
+  "lufs": -12.8,
+  "tp": 0.5,
+  "lra": 5.5,
+  "low": 0.642,
+  "cent": 1328,
+  "flux": 2.986,
+  "contrast_db": 5.2,
+  "flat_min": 0.5,
+  "intro_low": 0.74,
+  "outro_low": 0.87
+ },
+ "r2-b": {
+  "dur": 175.8,
+  "tempo": 123.0,
+  "lufs": -11.6,
+  "tp": 0.5,
+  "lra": 6.2,
+  "low": 0.653,
+  "cent": 1778,
+  "flux": 2.904,
+  "contrast_db": 4.2,
+  "flat_min": 0,
+  "intro_low": 0.79,
+  "outro_low": 1.12
+ },
+ "r2-c": {
+  "dur": 174.5,
+  "tempo": 123.0,
+  "lufs": -13.1,
+  "tp": 0.3,
+  "lra": 5.1,
+  "low": 0.537,
+  "cent": 1189,
+  "flux": 2.516,
+  "contrast_db": 5.9,
+  "flat_min": 0,
+  "intro_low": 0.56,
+  "outro_low": 1.0
+ }
+}

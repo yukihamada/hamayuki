@@ -37,6 +37,10 @@ The published #01 is not a single pass. After listening, we measured every track
 
 The mix is then rebuilt from the mastered PCM with the same v4 engine ([`hamayuki_master_v4.py`](pipeline/hamayuki_master_v4.py)), and the page's chapter times and waveform are regenerated from `master_report.json`.
 
+### New release: Salt in the Air (Extended Mix) — 2026-12-09
+
+A single made to go beyond the Beatport genre #1s of early December 2026: 9 MUREKA takes compared by machine, two edited into one track with DJ intro/outro and ukulele-led breaks. Independent review 47 → 86. Full making-of, code and data: [`releases/salt-in-the-air/`](releases/salt-in-the-air/).
+
 ### Reproducing it
 
 ```bash
@@ -63,6 +67,7 @@ pipeline/             Mastering, analysis, mixing, page generation and waveform 
 data/                 Analysis and mastering results (keys, sections, beats, loudness)
 web/                  Waveform player (wave.js) and waveform data (peaks.json)
 docs/                 Screenshots used in this README
+releases/             Making-of for single releases (salt-in-the-air)
 ```
 
 `pipeline/` is record-keeping code that assumes the working-folder layout used at production time (e.g. `~/workspace/pacifica-dance`). The audio files themselves are not in this repository (you can listen on the page).
@@ -109,6 +114,10 @@ Code (`pipeline/`, `web/`): MIT — see [LICENSE](LICENSE). Prompts and data: CC
 
 ミックスは同じv4エンジン（[`hamayuki_master_v4.py`](pipeline/hamayuki_master_v4.py)）でマスタリング済みPCMから作り直し、ページのチャプター時刻と波形は `master_report.json` から再生成する。
 
+### 新曲：Salt in the Air (Extended Mix)（2026-12-09）
+
+2026年12月上旬のBeatportジャンル1位を超えることを狙った新曲。MUREKAで9テイク作って機械で比べ、2本を編集して1曲に（DJ用イントロ・アウトロ、ウクレレが主役のブレイク）。独立評価 47→86。制作過程・コード・データは [`releases/salt-in-the-air/`](releases/salt-in-the-air/)。
+
 ### 再現するには
 
 ```bash
@@ -135,6 +144,7 @@ pipeline/             マスタリング・解析・ミックス・ページ生�
 data/                 解析とマスタリングの結果（キー、区間、拍、ラウドネス）
 web/                  波形プレーヤー（wave.js）と波形データ（peaks.json）
 docs/                 このREADMEで使うスクリーンショット
+releases/             シングルの制作過程（salt-in-the-air）
 ```
 
 `pipeline/` は制作時の作業フォルダ構成（`~/workspace/pacifica-dance` など）を前提にした記録用のコードです。音源ファイル自体はこのリポジトリに含めていません（ページで聴けます）。
