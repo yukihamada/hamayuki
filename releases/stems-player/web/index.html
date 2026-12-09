@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HAMAYUKI — パートで遊ぶ / Play the parts</title>
+<meta name="description" content="HAMAYUKI（浜雪）の全25曲を、ドラム・ベース・上もの・歌の4パートに分けて再生。パートを消す・ソロ・ループ・フィルター・テンポ変更ができ、各パートをダウンロードできます。">
+<link rel="canonical" href="https://pacifica.dance/hamayuki/stems/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HAMAYUKI — パートで遊ぶ / Play the parts">
+<meta property="og:description" content="全25曲を4パートに分けて、消したり重ねたりループしたり。Every HAMAYUKI track split into drums, bass, melody and vocals.">
+<meta property="og:url" content="https://pacifica.dance/hamayuki/stems/">
+<meta property="og:image" content="https://pacifica.dance/hamayuki/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b1420'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' fill='%23e9eef3'%3E%E9%9B%AA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#0b1420;--bg2:#101c2b;--ink:#e9eef3;--mute:#9aa9b8;--line:#22344a;--sun:#f0a36b;--sea:#5fb3c4;
+  --c-drums:#f0a36b;--c-bass:#7c9cff;--c-other:#5fd0b0;--c-vocals:#f27fb8;
+  --f-disp:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.7}
+body{padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--sea)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 0 max(16px,env(safe-area-inset-right,0px))}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:max(14px,env(safe-area-inset-top,0px));padding-bottom:6px}
+.back{font:500 13px var(--f-mono);letter-spacing:.08em;color:var(--mute);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:500 12px var(--f-mono);letter-spacing:.08em;background:none;color:var(--mute);border:0;padding:10px 14px;min-height:44px;min-width:48px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+h1{font-family:var(--f-disp);font-weight:800;font-size:clamp(30px,8vw,46px);line-height:1.1;margin:18px 0 8px;letter-spacing:-.01em}
+.lead{color:var(--mute);margin:0 0 18px}
+
+.pick{display:grid;grid-template-columns:44px 1fr 44px;gap:8px;align-items:center;margin-bottom:12px}
+.pick select{width:100%;height:48px;font:500 16px var(--f-body);color:var(--ink);background:var(--bg2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239aa9b8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid var(--line);border-radius:12px;padding:8px 36px 8px 12px;-webkit-appearance:none;appearance:none;min-width:0;text-overflow:ellipsis}
+.ib{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:18px;cursor:pointer}
+.ib:disabled{opacity:.35;cursor:default}
+
+.card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--bg2),var(--bg));padding:16px;display:grid;gap:14px}
+.ttl{display:flex;gap:14px;align-items:center}
+.play{flex:none;width:64px;height:64px;border-radius:50%;border:0;background:var(--sun);color:#1a1208;cursor:pointer;display:grid;place-items:center}
+.play svg{width:26px;height:26px}
+.play:disabled{opacity:.5;cursor:progress}
+.ttl b{display:block;font-family:var(--f-disp);font-size:20px;line-height:1.25}
+.meta{font:400 13px var(--f-mono);color:var(--mute)}
+.status{font-size:13px;color:var(--mute);min-height:1.5em}
+.status.err{color:#ff8f8f}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--sun);transition:width .15s}
+
+.lanes{display:grid;gap:8px}
+.lane{display:grid;grid-template-columns:minmax(0,1fr) 64px;grid-template-areas:"name solo" "wave wave" "vol vol";gap:6px 8px;padding:10px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.015)}
+@media (min-width:640px){.lane{grid-template-columns:150px 64px minmax(0,1fr) 110px;grid-template-areas:"name solo wave vol";align-items:center}}
+.lane .nm{grid-area:name;min-height:44px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--ink);font:600 15px var(--f-body);text-align:left;padding:6px 12px;cursor:pointer;display:flex;align-items:center;gap:10px}
+.lane .nm::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.lane .nm[aria-pressed="false"]{color:var(--mute);text-decoration:line-through}
+.lane .nm[aria-pressed="false"]::before{background:none;border:2px solid var(--c)}
+.lane .nm small{font:400 12px var(--f-body);color:var(--mute);text-decoration:none}
+.lane .so{grid-area:solo;min-height:44px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--mute);font:600 13px var(--f-body);cursor:pointer;padding:0 4px}
+.lane .so[aria-pressed="true"]{background:var(--c);color:#0b1420;border-color:var(--c)}
+.lane canvas{grid-area:wave;width:100%;height:44px;display:block;cursor:pointer;touch-action:pan-y}
+.lane input{grid-area:vol;width:100%;accent-color:var(--c);min-height:44px;margin:0}
+.lane.empty{opacity:.55}
+.lane.empty .nm,.lane.empty .so,.lane.empty input{pointer-events:none}
+
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row .lb{font:500 12px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);width:100%}
+.chip{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:500 14px var(--f-body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:disabled{opacity:.35;cursor:default;text-decoration:line-through}
+.chip.sm{min-height:44px;padding:6px 12px;font-size:13px}
+.ttl{position:sticky;top:0;z-index:2;background:var(--bg2);margin:-16px -16px 0;padding:12px 16px;border-radius:18px 18px 0 0;border-bottom:1px solid var(--line)}
+.hint{font-size:12px;color:var(--mute);width:100%}
+#nudge-o{font:500 12px var(--f-mono);color:var(--sun)}
+.sl{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 12px;align-items:center;width:100%}
+.sl input{width:100%;accent-color:var(--sun);min-height:44px;margin:0}
+.sl output{font:500 13px var(--f-mono);color:var(--mute);min-width:6.5em;text-align:right}
+.sl small{grid-column:1/-1;color:var(--mute);font-size:12px}
+.pos{font:500 14px var(--f-mono);color:var(--ink)}
+.keys{font-size:12px;color:var(--mute)}
+@media (hover:none){.keys{display:none}}
+
+.dl{display:grid;gap:8px}
+.dl .row a{min-height:44px;display:inline-flex;align-items:center;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px}
+.dl .row a::before{content:"↓";margin-right:6px;color:var(--sun)}
+.note{font-size:13px;color:var(--mute);margin:0}
+section.more{margin:26px 0 40px;display:grid;gap:10px}
+section.more h2{font-family:var(--f-disp);font-size:20px;margin:8px 0 0}
+section.more p{margin:0;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="back" id="back" href="/ja/djs/hamayuki/" data-i18n="back">← HAMAYUKI</a>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="ja" aria-pressed="true">JA</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<h1 data-i18n="h1">パートで遊ぶ</h1>
+<p class="lead" data-i18n="lead">HAMAYUKIの全25曲を、ドラム・ベース・上もの・歌の4つに分けました。パートを押すと消えます。重ねる、ループする、テンポを変える、ダウンロードする。</p>
+
+<div class="pick">
+  <button class="ib" id="prev" type="button" aria-label="前の曲" data-i18n-aria="prev">‹</button>
+  <select id="track" aria-label="曲を選ぶ" data-i18n-aria="pick"></select>
+  <button class="ib" id="next" type="button" aria-label="次の曲" data-i18n-aria="next">›</button>
+</div>
+
+<div class="card" id="player">
+  <div class="ttl">
+    <button class="play" id="play" type="button" aria-label="再生" data-i18n-aria="play">
+      <svg id="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+      <svg id="ico-pause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z" fill="currentColor"/></svg>
+    </button>
+    <div style="min-width:0">
+      <b id="title">—</b>
+      <span class="meta" id="meta"></span>
+      <div class="pos" id="pos" aria-live="off">0:00 · 1</div>
+    </div>
+  </div>
+  <div class="bar" id="loadbar" hidden><i></i></div>
+  <div class="status" id="status" role="status"></div>
+
+  <div class="lanes" id="lanes"></div>
+
+  <div class="row" role="group" aria-labelledby="lb-pre">
+    <span class="lb" id="lb-pre" data-i18n="presets">組み合わせ</span>
+    <button class="chip" type="button" data-pre="all" data-i18n="p_all">全部</button>
+    <button class="chip" type="button" data-pre="novox" data-i18n="p_novox">歌なし</button>
+    <button class="chip" type="button" data-pre="db" data-i18n="p_db">ドラム＋ベース</button>
+    <button class="chip" type="button" data-pre="drums" data-i18n="p_drums">ドラムだけ</button>
+    <button class="chip" type="button" data-pre="other" data-i18n="p_other">上ものだけ</button>
+    <button class="chip" type="button" data-pre="vocals" data-i18n="p_vocals">歌だけ</button>
+  </div>
+
+  <div class="row" role="group" aria-labelledby="lb-loop">
+    <span class="lb" id="lb-loop" data-i18n="loop">ループ（いまの位置を含む区切り）</span>
+    <button class="chip" type="button" data-loop="0" aria-pressed="true" data-i18n="off">オフ</button>
+    <button class="chip" type="button" data-loop="1" aria-pressed="false" data-i18n="l1">1小節</button>
+    <button class="chip" type="button" data-loop="4" aria-pressed="false" data-i18n="l4">4小節</button>
+    <button class="chip" type="button" data-loop="8" aria-pressed="false" data-i18n="l8">8小節</button>
+  </div>
+  <div class="row" role="group" aria-labelledby="lb-nudge">
+    <span class="lb" id="lb-nudge" data-i18n="nudge">小節の頭</span>
+    <button class="chip sm" id="nl" type="button" data-i18n="nl">← 1拍</button>
+    <button class="chip sm" id="nr" type="button" data-i18n="nr">1拍 →</button>
+    <span id="nudge-o" aria-live="polite"></span>
+    <span class="hint"><span id="lowconf" hidden data-i18n="lowconf"></span> <span data-i18n="nudge_h">小節の頭がずれて聞こえたら、1拍ずつ動かして直せます。</span></span>
+  </div>
+
+  <div class="row">
+    <span class="lb" data-i18n="filter">フィルター</span>
+    <div class="sl">
+      <input id="filter" type="range" min="-100" max="100" step="1" value="0" aria-label="フィルター" data-i18n-aria="filter">
+      <output id="filter-o">オフ</output>
+      <button class="chip sm" id="filter-r" type="button" data-i18n="reset">戻す</button>
+      <small data-i18n="filter_h">左＝こもらせる（低い音だけ）・右＝軽くする（高い音だけ）・真ん中＝オフ</small>
+    </div>
+  </div>
+  <div class="row">
+    <span class="lb" data-i18n="tempo">テンポ</span>
+    <div class="sl">
+      <input id="tempo" type="range" min="-8" max="8" step="0.5" value="0" aria-label="テンポ" data-i18n-aria="tempo">
+      <output id="tempo-o">123 BPM</output>
+      <button class="chip sm" id="tempo-r" type="button" data-i18n="reset">戻す</button>
+      <small data-i18n="tempo_h">±8%。レコードと同じく、速くすると音も高くなります。</small>
+    </div>
+  </div>
+  <p class="keys" data-i18n="keys">キーボード：スペース＝再生/停止、1〜4＝パートのオン/オフ、L＝ループ切替、←→＝1小節移動</p>
+</div>
+
+<section class="more">
+  <h2 data-i18n="dl_h">ダウンロード</h2>
+  <div class="dl">
+    <p class="note" data-i18n="dl_n">MP3内のBPMは整数に丸めてあります。正確な値・キー・小節線は下のJSONにあります。</p>
+    <div class="row" id="dl"></div>
+    <p class="note" data-i18n="license">個人の練習・DJ・リミックスの試作には自由に使ってください。作ったものを公開・販売するときは、先に<a href="/collab/">共作の窓口</a>から連絡をお願いします（いっしょに出せる形を相談します）。非圧縮（WAV 24bit）が必要なときも同じ窓口からどうぞ。</p>
+  </div>
+  <h2 data-i18n="how_h">この音について</h2>
+  <p data-i18n="how">完成した曲をAI（Demucs）でパートに分けたものです。パートどうしに少し音がにじみます（例：歌のパートに上ものがかすかに入る）。歌の無い曲は「歌」が空です。BPMと小節の位置はドラムの音から測りました。作曲はAI（MUREKA）、選曲・方向づけ・編集はHAMAYUKI。</p>
+  <p><a href="https://github.com/yukihamada/hamayuki" data-i18n="gh">制作過程とコード（GitHub）</a></p>
+</section>
+</div>
+<script src="/hamayuki/stems/stems.js?v=7" defer></script>
+</body>
+</html>

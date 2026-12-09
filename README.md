@@ -41,6 +41,10 @@ The mix is then rebuilt from the mastered PCM with the same v4 engine ([`hamayuk
 
 A single made to go beyond the Beatport genre #1s of early December 2026: 9 MUREKA takes compared by machine, two edited into one track with DJ intro/outro and ukulele-led breaks. Independent review 47 → 86. Full making-of, code and data: [`releases/salt-in-the-air/`](releases/salt-in-the-air/).
 
+### Play the parts — stems player — 2026-12-09
+
+All 25 tracks split into drums, bass, melody and vocals (Demucs), playable in the browser with mute/solo, bar-aligned loops, filter, tempo and downloads: https://pacifica.dance/hamayuki/stems/. Bar lines are placed on the kick's onset; independent review 67 → 98. Code, data and tests: [`releases/stems-player/`](releases/stems-player/).
+
 ### Reproducing it
 
 ```bash
@@ -67,7 +71,7 @@ pipeline/             Mastering, analysis, mixing, page generation and waveform 
 data/                 Analysis and mastering results (keys, sections, beats, loudness)
 web/                  Waveform player (wave.js) and waveform data (peaks.json)
 docs/                 Screenshots used in this README
-releases/             Making-of for single releases (salt-in-the-air)
+releases/             Making-of for releases (salt-in-the-air, stems-player)
 ```
 
 `pipeline/` is record-keeping code that assumes the working-folder layout used at production time (e.g. `~/workspace/pacifica-dance`). The audio files themselves are not in this repository (you can listen on the page).
@@ -118,6 +122,10 @@ Code (`pipeline/`, `web/`): MIT — see [LICENSE](LICENSE). Prompts and data: CC
 
 2026年12月上旬のBeatportジャンル1位を超えることを狙った新曲。MUREKAで9テイク作って機械で比べ、2本を編集して1曲に（DJ用イントロ・アウトロ、ウクレレが主役のブレイク）。独立評価 47→86。制作過程・コード・データは [`releases/salt-in-the-air/`](releases/salt-in-the-air/)。
 
+### パートで遊ぶ（2026-12-09）
+
+全25曲をドラム・ベース・上もの・歌に分け（Demucs）、ブラウザで消す・ソロ・小節に合わせたループ・フィルター・テンポ・ダウンロードができるページ：https://pacifica.dance/hamayuki/stems/ 。小節線はキックの鳴り始めに合わせた。独立評価 67→98。コード・データ・テストは [`releases/stems-player/`](releases/stems-player/)。
+
 ### 再現するには
 
 ```bash
@@ -144,7 +152,7 @@ pipeline/             マスタリング・解析・ミックス・ページ生�
 data/                 解析とマスタリングの結果（キー、区間、拍、ラウドネス）
 web/                  波形プレーヤー（wave.js）と波形データ（peaks.json）
 docs/                 このREADMEで使うスクリーンショット
-releases/             シングルの制作過程（salt-in-the-air）
+releases/             リリースの制作過程（salt-in-the-air、stems-player）
 ```
 
 `pipeline/` は制作時の作業フォルダ構成（`~/workspace/pacifica-dance` など）を前提にした記録用のコードです。音源ファイル自体はこのリポジトリに含めていません（ページで聴けます）。

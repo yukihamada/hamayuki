@@ -1,0 +1,237 @@
+{
+ "report": [
+  {
+   "tag": "chromium 390 ja",
+   "hscroll": false,
+   "options": 25,
+   "h1": "パートで遊ぶ",
+   "load_s": 1.9,
+   "advance": [
+    1.17,
+    2.17
+   ],
+   "rms": [
+    -20.0,
+    -19.6,
+    -92.3
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "510b6f67-21d5-4e62-8a95-0e3195289154"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "chromium 1280 en",
+   "hscroll": false,
+   "options": 25,
+   "h1": "Play the parts",
+   "load_s": 0.7,
+   "advance": [
+    1.16,
+    2.17
+   ],
+   "rms": [
+    -20.0,
+    -19.9,
+    -92.3
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "492fff24-2562-4d1d-bf56-b611ca28595e"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "chromium 390 en",
+   "hscroll": false,
+   "options": 25,
+   "h1": "Play the parts",
+   "load_s": 2.0,
+   "advance": [
+    1.16,
+    2.17
+   ],
+   "rms": [
+    -20.0,
+    -19.8,
+    -92.3
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "f18554ca-e2a8-4d60-bbe5-13c723a824ec"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "chromium 1280 ja",
+   "hscroll": false,
+   "options": 25,
+   "h1": "パートで遊ぶ",
+   "load_s": 1.4,
+   "advance": [
+    1.16,
+    2.17
+   ],
+   "rms": [
+    -19.9,
+    -19.9,
+    -92.3
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "b2e48387-e53f-4fb2-a502-4c91fd968e6b"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "webkit 390 ja",
+   "hscroll": false,
+   "options": 25,
+   "h1": "パートで遊ぶ",
+   "load_s": 3.6,
+   "advance": [
+    1.18,
+    2.18
+   ],
+   "rms": [
+    -19.9,
+    -19.8,
+    -91.8
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "996b2c2a-f3b2-4098-863d-4895c9263e84"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "webkit 1280 en",
+   "hscroll": false,
+   "options": 25,
+   "h1": "Play the parts",
+   "load_s": 1.6,
+   "advance": [
+    1.17,
+    2.17
+   ],
+   "rms": [
+    -19.8,
+    -20.2,
+    -91.8
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "2dd1f522-3454-413f-abc3-b777ed26d327"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "webkit 390 en",
+   "hscroll": false,
+   "options": 25,
+   "h1": "Play the parts",
+   "load_s": 2.8,
+   "advance": [
+    1.18,
+    2.18
+   ],
+   "rms": [
+    -19.8,
+    -19.8,
+    -91.8
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "f88e5d82-f762-4155-b91d-de4ecfe78514"
+   ],
+   "errors": []
+  },
+  {
+   "tag": "webkit 1280 ja",
+   "hscroll": false,
+   "options": 25,
+   "h1": "パートで遊ぶ",
+   "load_s": 2.1,
+   "advance": [
+    1.16,
+    2.17
+   ],
+   "rms": [
+    -20.1,
+    -19.9,
+    -91.7
+   ],
+   "seek": 129.2,
+   "loop": [
+    128.775,
+    130.726,
+    1.951
+   ],
+   "dl": [
+    "drums.mp3",
+    "bass.mp3",
+    "other.mp3",
+    "1179f790-abea-4fc7-90f8-70589a80f469"
+   ],
+   "errors": []
+  }
+ ],
+ "fails": []
+}
