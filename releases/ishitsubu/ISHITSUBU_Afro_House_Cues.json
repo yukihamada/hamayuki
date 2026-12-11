@@ -1,0 +1,76 @@
+{
+  "bpm": 122,
+  "bars": 112,
+  "sections": [
+    {
+      "bar": 1,
+      "seconds": 0.0,
+      "title": "DJ intro A"
+    },
+    {
+      "bar": 9,
+      "seconds": 15.738,
+      "title": "DJ intro B"
+    },
+    {
+      "bar": 17,
+      "seconds": 31.475,
+      "title": "Hook"
+    },
+    {
+      "bar": 25,
+      "seconds": 47.213,
+      "title": "Layer"
+    },
+    {
+      "bar": 33,
+      "seconds": 62.951,
+      "title": "Movement"
+    },
+    {
+      "bar": 41,
+      "seconds": 78.689,
+      "title": "Suspense"
+    },
+    {
+      "bar": 49,
+      "seconds": 94.426,
+      "title": "Break"
+    },
+    {
+      "bar": 57,
+      "seconds": 110.164,
+      "title": "Return"
+    },
+    {
+      "bar": 65,
+      "seconds": 125.902,
+      "title": "Peak A"
+    },
+    {
+      "bar": 73,
+      "seconds": 141.639,
+      "title": "Peak B"
+    },
+    {
+      "bar": 81,
+      "seconds": 157.377,
+      "title": "Release"
+    },
+    {
+      "bar": 89,
+      "seconds": 173.115,
+      "title": "Peel back"
+    },
+    {
+      "bar": 97,
+      "seconds": 188.852,
+      "title": "DJ outro A"
+    },
+    {
+      "bar": 105,
+      "seconds": 204.59,
+      "title": "DJ outro B"
+    }
+  ]
+}

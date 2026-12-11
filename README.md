@@ -37,6 +37,10 @@ The published #01 is not a single pass. After listening, we measured every track
 
 The mix is then rebuilt from the mastered PCM with the same v4 engine ([`hamayuki_master_v4.py`](pipeline/hamayuki_master_v4.py)), and the page's chapter times and waveform are regenerated from `master_report.json`.
 
+### ISHITSUBU (石つぶ) — four club mixes
+
+One synthesized pebble motif, four arrangements: Afro House, Melodic House, Deep House and Extended Club Techno. [Making-of, reproducible synthesis and mastering, beat cues and measurements](releases/ishitsubu/).
+
 ### New release: Salt in the Air (Extended Mix) — 2026-12-09
 
 A single made to go beyond the Beatport genre #1s of early December 2026: 9 MUREKA takes compared by machine, two edited into one track with DJ intro/outro and ukulele-led breaks. Independent review 47 → 86. Full making-of, code and data: [`releases/salt-in-the-air/`](releases/salt-in-the-air/).

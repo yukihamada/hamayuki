@@ -1,0 +1,114 @@
+{
+  "bpm": 134,
+  "bars": 144,
+  "sections": [
+    {
+      "bar": 1,
+      "seconds": 0.0,
+      "title": "DJイントロ A",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 9,
+      "seconds": 14.328,
+      "title": "DJイントロ B",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 17,
+      "seconds": 28.657,
+      "title": "接地",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 25,
+      "seconds": 42.985,
+      "title": "転がり",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 33,
+      "seconds": 57.313,
+      "title": "反射",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 41,
+      "seconds": 71.642,
+      "title": "断層",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 49,
+      "seconds": 85.97,
+      "title": "散弾",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 57,
+      "seconds": 100.299,
+      "title": "空洞",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 65,
+      "seconds": 114.627,
+      "title": "浮遊",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 73,
+      "seconds": 128.955,
+      "title": "再突入",
+      "kick_only_drop": true
+    },
+    {
+      "bar": 81,
+      "seconds": 143.284,
+      "title": "摩擦熱",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 89,
+      "seconds": 157.612,
+      "title": "跳石",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 97,
+      "seconds": 171.94,
+      "title": "石嵐",
+      "kick_only_drop": true
+    },
+    {
+      "bar": 105,
+      "seconds": 186.269,
+      "title": "破片",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 113,
+      "seconds": 200.597,
+      "title": "残光",
+      "kick_only_drop": true
+    },
+    {
+      "bar": 121,
+      "seconds": 214.925,
+      "title": "静止",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 129,
+      "seconds": 229.254,
+      "title": "DJアウトロ A",
+      "kick_only_drop": false
+    },
+    {
+      "bar": 137,
+      "seconds": 243.582,
+      "title": "DJアウトロ B",
+      "kick_only_drop": false
+    }
+  ]
+}
