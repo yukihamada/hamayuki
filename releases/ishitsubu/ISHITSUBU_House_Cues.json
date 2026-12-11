@@ -1,0 +1,66 @@
+{
+  "bpm": 126,
+  "bars": 96,
+  "sections": [
+    {
+      "bar": 1,
+      "seconds": 0.0,
+      "title": "砂利道"
+    },
+    {
+      "bar": 9,
+      "seconds": 15.238,
+      "title": "跳ねる足音"
+    },
+    {
+      "bar": 17,
+      "seconds": 30.476,
+      "title": "コードが開く"
+    },
+    {
+      "bar": 25,
+      "seconds": 45.714,
+      "title": "ポケット"
+    },
+    {
+      "bar": 33,
+      "seconds": 60.952,
+      "title": "反射光"
+    },
+    {
+      "bar": 41,
+      "seconds": 76.19,
+      "title": "足元"
+    },
+    {
+      "bar": 49,
+      "seconds": 91.429,
+      "title": "礫のブレイク"
+    },
+    {
+      "bar": 57,
+      "seconds": 106.667,
+      "title": "グルーヴ再開"
+    },
+    {
+      "bar": 65,
+      "seconds": 121.905,
+      "title": "夜の色"
+    },
+    {
+      "bar": 73,
+      "seconds": 137.143,
+      "title": "石と鍵盤"
+    },
+    {
+      "bar": 81,
+      "seconds": 152.381,
+      "title": "余韻"
+    },
+    {
+      "bar": 89,
+      "seconds": 167.619,
+      "title": "DJアウトロ"
+    }
+  ]
+}
